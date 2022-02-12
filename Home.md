@@ -5,3 +5,5 @@ Welcome to the QRHunter wiki!
 [Team Meeting 1](https://github.com/CMPUT301W22T06/QRHunter/wiki/1-2-2022)
 
 [Team Meeting 2](https://github.com/CMPUT301W22T06/QRHunter/wiki/8-2-2022)
+
+[CRC Cards](https://github.com/CMPUT301W22T06/QRHunter/wiki/CRC-Cards)
