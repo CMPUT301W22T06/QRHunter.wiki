@@ -15,3 +15,5 @@ Welcome to the QRHunter wiki!
 [Story Board](https://cdn.discordapp.com/attachments/938245212478787596/942208725215764530/storyboard_with_arrows.png) [(without arrows)](https://cdn.discordapp.com/attachments/938245212478787596/942208724867620875/storyboard_no_arrows.png)
 
 [User Stories](https://github.com/CMPUT301W22T06/QRHunter/issues?q=label%3Auser-stories)
+
+[UML Class Diagram](https://github.com/CMPUT301W22T06/QRHunter/wiki/UML-Class-Diagram)
