@@ -17,3 +17,5 @@ Welcome to the QRHunter wiki!
 [User Stories](https://github.com/CMPUT301W22T06/QRHunter/issues?q=label%3Auser-stories)
 
 [UML Class Diagram](https://github.com/CMPUT301W22T06/QRHunter/wiki/UML-Class-Diagram)
+
+[Sprint Planning for Halfway Mark](https://github.com/CMPUT301W22T06/QRHunter/wiki/Sprint-Planning-(Halfway))
