@@ -1,5 +1,7 @@
 Welcome to the QRHunter wiki!
 
+[Demo Video](https://youtu.be/ilqaDPbUYpI)
+
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439)
 
 [Team Meeting 1](https://github.com/CMPUT301W22T06/QRHunter/wiki/1-2-2022)
