@@ -1,6 +1,6 @@
 Welcome to the QRHunter wiki!
 
-[Demo Video](https://youtu.be/ilqaDPbUYpI)
+[Demo Video](https://youtu.be/E4vLHlB1zbE)
 
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439)
 
